@@ -1,0 +1,10 @@
+# GitHub Pages configuration
+theme: none
+
+# Plugin settings
+plugins:
+  - jekyll-github-metadata
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
